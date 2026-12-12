@@ -2,6 +2,10 @@
 
 An interactive load-testing dashboard prototype for exploring traffic scenarios and performance metrics.
 
+## Live demo
+
+Try SurgeLab here: [https://himanshu0404.github.io/surge-lab/](https://himanshu0404.github.io/surge-lab/)
+
 ## Features
 
 - Configure a target URL and HTTP method (GET, POST, PUT, DELETE)
